@@ -79,9 +79,21 @@ A **modern GUI tool** for **editing, converting and combining videos and audio**
 
 ---
 
+## Installation
+
+The easiest way to install AVE is with WinGet:
+
+```powershell
+winget install Avarwand.AVE
+```
+
+Alternatively, download a release from the [GitHub Releases](https://github.com/avarwand/AVE/releases) page.
+
+---
+
 ## How to Use
 
-1. Download the latest version from the [Releases](https://github.com/avarwand/AVE/releases) page and unzip it (run the installer for the installer version)
+1. After download, unzip it (run the installer for the installer version)
 2. **Choose a feature** from the main menu, or find it with the search field
 3. **Import** your files by click or drag & drop
 4. Choose your **settings** and the **output path**
