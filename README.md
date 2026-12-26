@@ -4,6 +4,8 @@ Avarwand
 
 # Video Editor
 
+[![WinGet Package](https://img.shields.io/winget/v/Avarwand.AVE?style=for-the-badge&logo=windows&logoColor=white&label=WINGET&labelColor=1F1F1F&color=0078D4)](https://winstall.app/apps/Avarwand.AVE)
+
 </div>
 
 A **modern GUI tool** for **editing, converting and combining videos and audio**, from quick everyday jobs to a full multi-track timeline, with precision, speed, and safety.
